@@ -6,6 +6,8 @@ import Login from "./components/login.jsx"
 import Profile from "./components/Profile.jsx"
 import appStore from "./utils/appStore"
 import Feed from "./components/Feed.jsx"
+import Connections from "./components/Connections.jsx"
+import Request from "./components/Request.jsx"
 
 function App() {
 
@@ -18,6 +20,8 @@ function App() {
              <Route path="/" element={<Feed />} />
               <Route path="/login" element={<Login />} />
               <Route path="/profile" element={<Profile />} />
+               <Route path="/connections" element={<Connections />} />
+                <Route path="/requests" element={<Request />} />
             </Route>
           </Routes>
         </BrowserRouter>
